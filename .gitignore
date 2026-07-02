@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 模型缓存
+models/
+*.bin
+*.safetensors
+
+# 运行产物
+uploads/
+outputs/
+output/
+output_tiny/
+samples/
+*.log
+runs/
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 环境变量
+.env
+.env.local
+
+# 测试 / 覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VideoTranscript 运行时数据
+appdata/
+
+# 内置 FFmpeg 二进制 (走下载脚本 scripts/download_ffmpeg.py, 不纳入版本控制)
+ffmpeg/bin/*.exe
+ffmpeg/bin/*.zip
